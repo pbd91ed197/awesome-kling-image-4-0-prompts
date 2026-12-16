@@ -36,7 +36,7 @@ Kling Image 4.0 is Kling Image 4.0 for stylized character and product imagery.
 
 - **63** prompts in this collection
 - **9** Category
-- Last updated: 2026-12-15
+- Last updated: 2026-12-16
 - apimart.ai/model/kling-image-4-0
 
 ## Browse by Category
